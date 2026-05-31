@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "MySqlMCP HTTP": {
+      "commandName": "Project",
+      "commandLineArgs": "--transport http",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "healthz",
+      "applicationUrl": "http://localhost:3125",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    "MySqlMCP STDIO": {
+      "commandName": "Project",
+      "commandLineArgs": "--transport stdio",
+      "dotnetRunMessages": false,
+      "launchBrowser": false,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
